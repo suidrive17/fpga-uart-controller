@@ -1,0 +1,23 @@
+# Vivado generated directories
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.tmp/
+.Xil/
+
+# Generated files and logs
+*.log
+*.jou
+*.str
+*.wdb
+*.dcp
+*.bit
+*.backup
+*.bak
+
+# Operating system files
+Thumbs.db
+.DS_Store
