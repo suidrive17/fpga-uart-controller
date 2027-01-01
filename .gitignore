@@ -21,3 +21,6 @@
 # Operating system files
 Thumbs.db
 .DS_Store
+
+# Vivado-generated metadata
+vivado_featurestore.json
